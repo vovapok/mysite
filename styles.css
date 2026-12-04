@@ -33,7 +33,7 @@ header {
     max-width: 1000px;    
     margin: 0px;      
     line-height: 1.6;
-    padding: 20px 0px 0px 0px;
+    padding: 0px;
 }
 
 nav a {
@@ -273,7 +273,7 @@ a {
 
 .hero-image img {
     display: block;
-    width: 100%;
+    width: 85%;
     height: auto;
 }
 
@@ -328,10 +328,127 @@ footer {
     padding: 0px 30px 0px 30px; 
 }
 
+.hero-image {
+    width: 260px;
+    max-width: 100%;
+}
+
+.hero-section.os {
+    justify-content: space-between;
+}
+
+.hero-section.os h1#vs {
+    font-size: 5rem;
+    margin: 0;
+    padding: 0;
+}
+
+.hero-section.compare {
+    justify-content: center;
+}
+
+.philosophies-section.box {
+    margin: 16px 40px;
+    padding: 16px 20px;
+    border: 1px solid #333;
+    border-radius: 12px;
+}
+
+.box .philosophy-card {
+    flex: 1;
+    margin-bottom: 0;
+}
+
+.box .philosophy-card p {
+    padding: 0;
+}
+
+.philosophy-card.row {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 12px;
+    align-items: center;
+    text-align: left;
+}
+
+.philosophy-card.row img {
+    grid-row: span 2;
+    width: 2.5rem;
+}
+
+.philosophy-card.distro img {
+    width: 3rem;
+}
+
+.philosophies-section .table-wrap {
+    display: block;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    min-width: 640px;
+    border-collapse: collapse;
+    background: #ccccce;
+    color: #1a1a1a;
+}
+
+th,
+td {
+    padding: 10px;
+    border: 1px solid #17181a;
+    text-align: center;
+    font-size: 14px;
+}
+
+th {
+    background: #e0e0e0;
+}
+
+td:first-child {
+    text-align: left;
+    font-weight: bold;
+}
+
+.philosophy-card.distro p {
+    text-align: center;
+    font-size: 14px;
+}
+
+.facts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px 40px;
+    margin: 25px 0;
+}
+
+.facts b {
+    display: block;
+    font-size: 26px;
+}
+
+.facts span {
+    color: #8e9299;
+    font-size: 14px;
+}
+
+.hero-actions {
+    flex-wrap: wrap;
+}
+
+.philosophy-card.distro a {
+    margin-top: auto;
+    padding: 0;
+    color: #1a1a1a;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
 @media (max-width: 1600px) {
     .hero-section {
         gap: 5vw;
-        padding: 20px 30px 0;
+        padding: 20px 40px 0;
     }
 
     h1#vs {
@@ -383,6 +500,10 @@ footer {
         padding: 20px 30px 0;
     }
 
+    .hero-image img {
+    display: none;
+    }
+
     h1#vs {
         font-size: 44px;
     }
@@ -422,12 +543,26 @@ footer {
     footer {
         padding: 10px 30px;
     }
+
+    .philosophies-section.box {
+        margin: 16px 30px;
+    }
+
+    .box .philosophy-card {
+        flex: 1 1 300px;
+    }
 }
 
 @media (max-width: 768px) {
     nav {
         flex-wrap: wrap;
         align-items: center;
+    }
+
+    .hero-image img {
+    display: none;
+    width: 50%;
+    margin-left: auto;
     }
 
     #page-title {
@@ -543,6 +678,80 @@ footer {
 
     .axis-title {
         font-size: 13px;
+    }
+
+    .philosophies-section.box {
+        margin: 12px 16px;
+        padding: 12px;
+    }
+
+    .box .philosophy-card {
+        flex: none;
+    }
+
+    .hero-image {
+        align-self: center;
+    }
+
+    .hero-section.compare .hero-button {
+        grid-template-columns: 1fr;
+    }
+
+    .philosophies-section .table-wrap {
+        overflow-x: visible;
+    }
+
+    table,
+    tbody,
+    tr,
+    td {
+        display: block;
+        min-width: 0;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    table {
+        background: none;
+    }
+
+    thead {
+        display: none;
+    }
+
+    tr {
+        margin-bottom: 14px;
+        background: #ccccce;
+        color: #1a1a1a;
+        border-radius: 8px;
+        overflow: hidden;
+    }
+
+    td {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        border: 0;
+        border-top: 1px solid #b5b5b8;
+        text-align: right;
+    }
+
+    td::before {
+        content: attr(data-label);
+        font-weight: bold;
+        text-align: left;
+    }
+
+    td:first-child {
+        display: block;
+        border-top: 0;
+        background: #e0e0e0;
+        font-size: 16px;
+        text-align: left;
+    }
+
+    td:first-child::before {
+        content: none;
     }
 }
 
