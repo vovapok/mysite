@@ -3,7 +3,7 @@ nav {
     padding: 10px;
     display: flex;
     justify-content: space-between;
-    align-items: right ;
+    align-items: right;
     color: #ffffff;
 
 }
@@ -15,23 +15,25 @@ header {
     z-index: 100;
     background-color: #17181a;
 }
+
 .philosophies-section p {
-    max-width: 950px; 
+    max-width: 950px;
     padding: 0px 0px 20px 0px;
 }
+
 .line-active {
     text-decoration: underline 2px solid #cfd1d0;
-    text-underline-offset: 10px; 
+    text-underline-offset: 10px;
 }
 
 .line-active a:hover {
     text-decoration: underline 2px solid #393939;
-    transition: all 0.3s ease;   
+    transition: all 0.3s ease;
 }
 
 #main-content p {
-    max-width: 1000px;    
-    margin: 0px;      
+    max-width: 1000px;
+    margin: 0px;
     line-height: 1.6;
     padding: 0px;
 }
@@ -42,6 +44,7 @@ nav a {
     padding: 10px;
     transition: background-color 0.3s ease;
 }
+
 ul#menu {
     list-style-type: none;
     margin: 0;
@@ -51,7 +54,7 @@ ul#menu {
     align-items: center;
     gap: 20px;
     font-size: 18px;
-}   
+}
 
 
 #page-title {
@@ -65,6 +68,7 @@ ul#menu {
     margin: 0;
     padding: 0;
 }
+
 body {
     font-family: 'Roboto', Arial, sans-serif;
     margin: 0;
@@ -72,13 +76,15 @@ body {
     background-color: #17181a;
     color: #ffffff;
 }
+
 .philosophies-section {
     padding: 0px 40px 0px 40px;
-    border-radius: 0px; 
+    border-radius: 0px;
     margin-top: 0px;
     justify-content: center;
     align-items: center;
 }
+
 .philosophy-card {
     display: flex;
     flex-direction: column;
@@ -89,14 +95,17 @@ body {
     margin-bottom: 20px;
     color: #1a1a1a
 }
+
 .philosophy-card:hover {
-    transform:translateY(-4px);
-    transition: all 0.5s ease-out;   
+    transform: translateY(-4px);
+    transition: all 0.5s ease-out;
 }
+
 .philosophy-card h3 {
     color: #1a1a1a;
     margin: 0;
-}   
+}
+
 .philosophies-section h2 {
     color: #ffffff;
     justify-content: center;
@@ -106,6 +115,7 @@ body {
 .philosophy-card img {
     width: 4rem;
 }
+
 .philosophies-section div {
     gap: 1.5vh;
     display: flex;
@@ -115,22 +125,26 @@ div#main-content {
     color: #ffffff;
     font-size: 18px;
     max-width: 1000px;
-}   
+}
+
 h1#vs {
     color: #ffffff;
     font-size: 59px;
     margin: 20px 0px 20px 0px;
 }
+
 hr#line {
     border: 1px solid #ffffff;
-    margin-bottom: 1px; 
+    margin-bottom: 1px;
     margin: 0px;
 }
+
 section#comparison-section {
     padding: 20px 40px 20px 40px;
     border-radius: 0px;
     margin-top: 0%;
 }
+
 ul#comparison-menu {
     list-style-type: none;
     text-decoration: none;
@@ -288,10 +302,11 @@ a {
     width: 25px;
     height: auto;
 }
+
 .hero-button {
     display: flex;
     gap: 2vh;
-}    
+}
 
 .hero-button a {
     display: inline-flex;
@@ -308,6 +323,7 @@ a {
     margin-bottom: 10px;
     flex-direction: row-reverse;
 }
+
 .hero-button a:hover {
     background-color: #555;
     color: #fff;
@@ -315,17 +331,19 @@ a {
 }
 
 .hero-button a.btn-light {
-    background-color: #e0e0e0; 
-    color: #212121; 
+    background-color: #e0e0e0;
+    color: #212121;
     border-color: #e0e0e0;
 }
+
 .hero-button a.btn-light:hover {
-    background-color: #ffffff; 
+    background-color: #ffffff;
 }
+
 footer {
     display: flex;
     justify-content: space-between;
-    padding: 0px 30px 0px 30px; 
+    padding: 0px 30px 0px 30px;
 }
 
 .hero-image {
@@ -445,6 +463,45 @@ td:first-child {
     text-decoration: underline;
 }
 
+.philosophy-card.info {
+    align-items: flex-start;
+    text-align: left;
+}
+
+.info h3 {
+    margin-bottom: 12px;
+}
+
+.info ul {
+    margin: 0;
+    padding-left: 20px;
+    columns: 2;
+    column-gap: 40px;
+    line-height: 1.9;
+}
+
+.info li {
+    break-inside: avoid;
+}
+
+.info ul.chips {
+    columns: auto;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.chips li {
+    padding: 6px 12px;
+    background: #e0e0e0;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+
+
 @media (max-width: 1600px) {
     .hero-section {
         gap: 5vw;
@@ -501,7 +558,7 @@ td:first-child {
     }
 
     .hero-image img {
-    display: none;
+        display: none;
     }
 
     h1#vs {
@@ -560,9 +617,7 @@ td:first-child {
     }
 
     .hero-image img {
-    display: none;
-    width: 50%;
-    margin-left: auto;
+        align-self: center;
     }
 
     #page-title {
@@ -581,7 +636,7 @@ td:first-child {
         padding-top: 10px;
     }
 
-    #burger-toggle:checked ~ ul#menu {
+    #burger-toggle:checked~ul#menu {
         display: flex;
     }
 
@@ -784,9 +839,14 @@ td:first-child {
     .osnova {
         padding-right: 36px;
     }
+
+    .info ul {
+        columns: 1;
+    }
 }
 
 @media (hover: none) {
+
     .philosophy-card:hover,
     .hero-button a:hover {
         transform: none;
