@@ -356,7 +356,7 @@ footer {
 }
 
 .hero-section.os h1#vs {
-    font-size: 5rem;
+    font-size: 4rem;
     margin: 0;
     padding: 0;
 }
@@ -500,7 +500,10 @@ td:first-child {
     font-size: 14px;
 }
 
-
+summary {
+    cursor: pointer;
+    width: 100%;
+}
 
 @media (max-width: 1600px) {
     .hero-section {
