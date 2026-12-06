@@ -259,6 +259,23 @@ ul#comparison-menu {
     text-align: center;
 }
 
+.chart-source {
+    margin-top: 8px;
+    color: var(--muted);
+    font-size: 12px;
+    text-align: center;
+}
+
+.chart-source a {
+    padding: 0;
+    color: inherit;
+    text-decoration: underline;
+}
+
+.chart-source a:hover {
+    color: #ffffff;
+}
+
 #burger-toggle {
     display: none;
 }
@@ -466,6 +483,7 @@ td:first-child {
 .philosophy-card.info {
     align-items: flex-start;
     text-align: left;
+    margin-bottom: 10px;
 }
 
 .info h3 {
